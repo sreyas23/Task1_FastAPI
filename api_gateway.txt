@@ -1,0 +1,6 @@
+#API Gateway:
+
+So, an api gateway is the entry point for all the client requests in large,distributed systems.It is like a security guard and traffic controller as it sits between client and backend services.
+So The API Gateway, validates the request which means it checks whether the request is in proper formatting,right headers,right body if needed if not we can immediately reject it, if it does it movesto the next step.The step two is run the middleware. So it is it will be sending a request to external service, 
+and get some data from there,say authentication service or logging service or monitoring service etc.Once it gets the response from external service,it will forward the request to appropriate backend service which is going to handle that request and send back the response to the client.
+There are multiple responsibilities an api gateway does, and I went through those.
